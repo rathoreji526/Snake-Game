@@ -1,8 +1,8 @@
 import javax.swing.*;
 
-public class Snake2D extends JFrame {
+public class SnakeGame extends JFrame {
     Board board;
-    Snake2D(){
+    SnakeGame(){
         board = new Board();
         add(board);
         pack();
@@ -11,6 +11,6 @@ public class Snake2D extends JFrame {
     }
 
     public static void main(String[] args) {
-        Snake2D snake2D = new Snake2D();
+        SnakeGame snakeGame = new SnakeGame();
     }
 }
